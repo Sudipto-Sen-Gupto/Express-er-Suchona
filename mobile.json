@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "brand": "Apple",
+    "model": "iPhone 15 Pro",
+    "price": 1199,
+    "os": "iOS 17",
+    "storage": "256GB",
+    "battery": "3274mAh",
+    "camera": "48MP Triple",
+    "description": "A high-end flagship iPhone with the A17 Pro chip and titanium design."
+  },
+  {
+    "id": 2,
+    "brand": "Samsung",
+    "model": "Galaxy S24 Ultra",
+    "price": 1099,
+    "os": "Android 14 (One UI 6)",
+    "storage": "512GB",
+    "battery": "5000mAh",
+    "camera": "200MP Quad",
+    "description": "Premium Android smartphone with a powerful zoom camera and S Pen support."
+  },
+  {
+    "id": 3,
+    "brand": "Xiaomi",
+    "model": "Redmi Note 13 Pro+",
+    "price": 399,
+    "os": "Android 14 (MIUI 15)",
+    "storage": "256GB",
+    "battery": "5000mAh",
+    "camera": "200MP Triple",
+    "description": "Mid-range phone with excellent camera quality and fast charging support."
+  },
+  {
+    "id": 4,
+    "brand": "OnePlus",
+    "model": "OnePlus 12",
+    "price": 799,
+    "os": "Android 14 (OxygenOS)",
+    "storage": "512GB",
+    "battery": "5400mAh",
+    "camera": "50MP Triple",
+    "description": "Flagship killer offering premium performance and clean software experience."
+  },
+  {
+    "id": 5,
+    "brand": "Google",
+    "model": "Pixel 8 Pro",
+    "price": 999,
+    "os": "Android 14 (Pixel UI)",
+    "storage": "128GB",
+    "battery": "5050mAh",
+    "camera": "50MP Triple",
+    "description": "Google’s AI-powered smartphone with advanced camera and real-time language features."
+  }
+]
